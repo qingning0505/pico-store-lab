@@ -2,7 +2,7 @@ import project from '../../../project-links.json' with { type: 'json' };
 
 export const githubOwner = project.githubOwner;
 export const repositoryUrl = `https://${project.githubHost}/${project.githubOwner}/${project.storeRepository}`;
-export const bridgeRepositoryUrl = `https://${project.githubHost}/${project.githubOwner}/${project.bridgeRepository}`;
+export const bridgeRepositoryUrl = `https://${project.githubHost}/${project.bridgeOwner ?? project.githubOwner}/${project.bridgeRepository}`;
 export const releasesUrl = `${repositoryUrl}/releases/latest`;
 export const releaseDownloadUrl = `${releasesUrl}/download/`;
 export const ownerUrl = `https://${project.githubHost}/${project.githubOwner}`;

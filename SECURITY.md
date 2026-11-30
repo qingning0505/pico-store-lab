@@ -6,7 +6,7 @@ Security fixes are applied to the latest release line. Pre-1.0 APIs may change w
 
 ## Reporting
 
-Please use [GitHub's private vulnerability report](https://github.com/nkanf-dev/pico-store-lab/security/advisories/new) when available. Do not publish account tokens, session files, verification codes, signed download links, or exploit details in a public issue. If private reporting is unavailable, open a public issue containing only a request for a private reporting channel, not the vulnerability details.
+Please use [GitHub's private vulnerability report](https://github.com/qingning0505/pico-store-lab/security/advisories/new) when available. Do not publish account tokens, session files, verification codes, signed download links, or exploit details in a public issue. If private reporting is unavailable, open a public issue containing only a request for a private reporting channel, not the vulnerability details.
 
 ## Boundaries
 
