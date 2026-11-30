@@ -15,8 +15,8 @@ keywords = ["pico", "vr", "sdk", "store"]
 classifiers = ["Programming Language :: Python :: 3", "Programming Language :: Python :: 3 :: Only"]
 
 [project.urls]
-Repository = "https://github.com/nkanf-dev/pico-store-lab"
-Issues = "https://github.com/nkanf-dev/pico-store-lab/issues"
+Repository = "https://github.com/qingning0505/pico-store-lab"
+Issues = "https://github.com/qingning0505/pico-store-lab/issues"
 
 [project.scripts]
 pico-store-py = "pico_store_lab.cli:main"

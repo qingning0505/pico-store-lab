@@ -2,9 +2,9 @@
 
 # PICO Store Lab
 
-[![CI](https://github.com/nkanf-dev/pico-store-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nkanf-dev/pico-store-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/qingning0505/pico-store-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/qingning0505/pico-store-lab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-b13a22.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/nkanf-dev/pico-store-lab?include_prereleases\&color=b13a22)](https://github.com/nkanf-dev/pico-store-lab/releases)
+[![Release](https://img.shields.io/github/v/release/qingning0505/pico-store-lab?include_prereleases\&color=b13a22)](https://github.com/qingning0505/pico-store-lab/releases)
 
 [简体中文](README.zh-CN.md) · [Website](https://pico.qn0505.cc.cd/en/) · [Installation guide](https://pico.qn0505.cc.cd/en/guides/install-global-apps/) · [Download a client](https://pico.qn0505.cc.cd/en/download/)
 
@@ -61,7 +61,7 @@ If the email hasn’t arrived, check your spam folder and confirm you entered th
 
 Install PICO Store Lab on your headset once, then use it to find and install apps without a computer.
 
-1. Download `pico-store-android.apk` from the [latest release](https://github.com/nkanf-dev/pico-store-lab/releases/latest). Open it with your headset’s APK installer, if available, or install it from a computer with ADB:
+1. Download `pico-store-android.apk` from the [latest release](https://github.com/qingning0505/pico-store-lab/releases/latest). Open it with your headset’s APK installer, if available, or install it from a computer with ADB:
    ```sh
    adb devices                         # accept the USB debugging prompt in the headset
    adb install -r pico-store-android.apk
@@ -77,9 +77,9 @@ Download the installer for your computer and open **PICO Store Lab** to search, 
 
 | System  | x64 / Intel                                                                                                             | ARM64 / Apple silicon                                                                                                       |
 | ------- | ----------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| Windows | [Windows x64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-windows-x64.exe)  | [Windows ARM64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-windows-arm64.exe)  |
-| macOS   | [macOS x64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-macos-x64.dmg)      | [macOS ARM64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-macos-arm64.dmg)      |
-| Linux   | [Linux x64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-linux-x64.AppImage) | [Linux ARM64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-linux-arm64.AppImage) |
+| Windows | [Windows x64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-windows-x64.exe)  | [Windows ARM64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-windows-arm64.exe)  |
+| macOS   | [macOS x64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-macos-x64.dmg)      | [macOS ARM64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-macos-arm64.dmg)      |
+| Linux   | [Linux x64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-linux-x64.AppImage) | [Linux ARM64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-linux-arm64.AppImage) |
 
 - **Windows:** Run the installer, then open the app from the Start menu.
 - **macOS:** Open the DMG and drag the app into Applications.
@@ -168,7 +168,7 @@ PICO Store Lab includes SDKs for searching apps, retrieving app details, email s
 Clone the repository and run the commands for the component you want to work on:
 
 ```sh
-git clone https://github.com/nkanf-dev/pico-store-lab.git
+git clone https://github.com/qingning0505/pico-store-lab.git
 cd pico-store-lab
 
 # TypeScript SDK and website — Node.js 25+

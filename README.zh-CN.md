@@ -2,9 +2,9 @@
 
 # PICO Store Lab
 
-[![CI](https://github.com/nkanf-dev/pico-store-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/nkanf-dev/pico-store-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/qingning0505/pico-store-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/qingning0505/pico-store-lab/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-b13a22.svg)](LICENSE)
-[![Release](https://img.shields.io/github/v/release/nkanf-dev/pico-store-lab?include_prereleases&color=b13a22)](https://github.com/nkanf-dev/pico-store-lab/releases)
+[![Release](https://img.shields.io/github/v/release/qingning0505/pico-store-lab?include_prereleases&color=b13a22)](https://github.com/qingning0505/pico-store-lab/releases)
 
 [English](README.md) · [在线使用](https://pico.qn0505.cc.cd/) · [安装指南](https://pico.qn0505.cc.cd/guides/install-global-apps/) · [下载客户端](https://pico.qn0505.cc.cd/download/)
 
@@ -60,7 +60,7 @@
 
 先在头显上安装 PICO Store Lab，之后就可以直接在头显里查找、下载和安装应用，无需电脑。
 
-1. 从[最新发布](https://github.com/nkanf-dev/pico-store-lab/releases/latest)下载 `pico-store-android.apk`。如果头显有 APK 安装器，可以直接打开文件；也可以开启 USB 调试、连接电脑后通过 ADB 安装：
+1. 从[最新发布](https://github.com/qingning0505/pico-store-lab/releases/latest)下载 `pico-store-android.apk`。如果头显有 APK 安装器，可以直接打开文件；也可以开启 USB 调试、连接电脑后通过 ADB 安装：
 
    ```sh
    adb devices                         # 在头显中同意 USB 调试授权
@@ -78,9 +78,9 @@
 
 | 系统 | x64 / Intel | ARM64 / Apple 芯片 |
 | --- | --- | --- |
-| Windows | [Windows x64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-windows-x64.exe) | [Windows ARM64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-windows-arm64.exe) |
-| macOS | [macOS x64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-macos-x64.dmg) | [macOS ARM64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-macos-arm64.dmg) |
-| Linux | [Linux x64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-linux-x64.AppImage) | [Linux ARM64](https://github.com/nkanf-dev/pico-store-lab/releases/latest/download/pico-store-desktop-linux-arm64.AppImage) |
+| Windows | [Windows x64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-windows-x64.exe) | [Windows ARM64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-windows-arm64.exe) |
+| macOS | [macOS x64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-macos-x64.dmg) | [macOS ARM64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-macos-arm64.dmg) |
+| Linux | [Linux x64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-linux-x64.AppImage) | [Linux ARM64](https://github.com/qingning0505/pico-store-lab/releases/latest/download/pico-store-desktop-linux-arm64.AppImage) |
 
 - **Windows**：运行安装程序，从开始菜单打开应用。
 - **macOS**：打开 DMG，将应用拖入 Applications。
@@ -169,7 +169,7 @@ pico-store-py --region cn login-window
 克隆仓库后，运行你需要开发的组件：
 
 ```sh
-git clone https://github.com/nkanf-dev/pico-store-lab.git
+git clone https://github.com/qingning0505/pico-store-lab.git
 cd pico-store-lab
 
 # TypeScript SDK 与网站：Node.js 25+

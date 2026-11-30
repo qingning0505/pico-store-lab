@@ -2,7 +2,7 @@
 
 A native desktop app built with [GPUI](https://www.gpui.rs/). Search PICO apps, sign in with your PICO international account, and download APKs to install on your headset.
 
-[Download for Windows, macOS, or Linux](https://github.com/nkanf-dev/pico-store-lab/releases/latest) · [中文使用指南](../../README.zh-CN.md#3-windowsmacos-与-linux-桌面客户端)
+[Download for Windows, macOS, or Linux](https://github.com/qingning0505/pico-store-lab/releases/latest) · [中文使用指南](../../README.zh-CN.md#3-windowsmacos-与-linux-桌面客户端)
 
 ## Install
 

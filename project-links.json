@@ -1,8 +1,9 @@
 {
   "githubHost": "github.com",
   "githubApiHost": "api.github.com",
-  "githubOwner": "nkanf-dev",
+  "githubOwner": "qingning0505",
   "storeRepository": "pico-store-lab",
+  "bridgeOwner": "nkanf-dev",
   "bridgeRepository": "pico-matrix-bridge",
   "websiteOrigin": "https://pico.qn0505.cc.cd",
   "picoRegistrationUrl": "https://sso-global.picoxr.com/"

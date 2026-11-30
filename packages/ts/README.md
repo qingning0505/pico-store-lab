@@ -26,4 +26,4 @@ const client = new PicoStoreClient({ deviceName: 'YOUR_DEVICE', language: 'en',
 
 `email` and `codeFromUser` come from your app's UI. The high-level client performs network requests only when its methods are called. You can inject a transport; the low-level protocol API stays public.
 
-Device installation remains an Android system operation; see the [player guide](https://github.com/nkanf-dev/pico-store-lab#player-guide).
+Device installation remains an Android system operation; see the [player guide](https://github.com/qingning0505/pico-store-lab#player-guide).
