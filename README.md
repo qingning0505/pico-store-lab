@@ -8,7 +8,7 @@
 
 [简体中文](README.zh-CN.md) · [Website](https://pico.qn0505.cc.cd/en/) · [Installation guide](https://pico.qn0505.cc.cd/en/guides/install-global-apps/) · [Download a client](https://pico.qn0505.cc.cd/en/download/)
 
-Looking for VRChat, YouTube VR or Virtual Desktop on a PICO headset with the China-region store? PICO Store Lab helps you find the PICO version, download it with your PICO international account, and install it without changing the headset's region. Apps that use PICO accounts can use international sign-in adaptation.
+Looking for VRChat, YouTube VR or Virtual Desktop on a PICO headset with the China-region store? PICO Store Lab helps you find the PICO version, download it with your PICO global account, and install it without changing the headset's region. Apps that use PICO accounts can use global sign-in adaptation.
 
 Use the website to save an APK to your computer, or use the Android app to download and install on your headset.
 
@@ -33,9 +33,9 @@ On the China storefront, JigSpace and WPS Office stay in the first and third rec
 <a id="player-guide"></a>
 ## Download and install
 
-You’ll need a **PICO international account**. Don’t have one? [Register on PICO’s website](https://sso-global.picoxr.com/) by choosing **Sign Up**, then return here to sign in.
+You’ll need a **PICO global account**. Don’t have one? [Register on PICO’s website](https://sso-global.picoxr.com/) by choosing **Sign Up**, then return here to sign in.
 
-The [installation guide](https://pico.qn0505.cc.cd/en/guides/install-global-apps/) covers account registration, downloading, installing, and common questions. For apps that use PICO accounts, follow the [international sign-in guide](https://pico.qn0505.cc.cd/en/guides/international-sign-in/). The [technical guide](https://pico.qn0505.cc.cd/en/guides/how-adaptation-works/) explains how adaptation works.
+The [installation guide](https://pico.qn0505.cc.cd/en/guides/install-global-apps/) covers account registration, downloading, installing, and common questions. For apps that use PICO accounts, follow the [global sign-in guide](https://pico.qn0505.cc.cd/en/guides/international-sign-in/). The [technical guide](https://pico.qn0505.cc.cd/en/guides/how-adaptation-works/) explains how adaptation works.
 
 App availability depends on your account’s region. For paid apps, purchase them in PICO Store before downloading.
 
@@ -46,9 +46,9 @@ App availability depends on your account’s region. For paid apps, purchase the
 3. For a free app you haven’t added to your account yet, choose **Get free app**.
 4. Choose **Download APK**. Once it finishes, install the file on your headset using its APK installer or ADB.
 
-If the email hasn’t arrived, check your spam folder and confirm you entered the email used for your PICO international account.
+If the email hasn’t arrived, check your spam folder and confirm you entered the email used for your PICO global account.
 
-**China mainland store.** The web download panel has an **International / China (mainland)** switch. Choose **China (mainland)** to search the China store (`appstore-cn.picoxr.com`) and sign in with a China mobile number: enter the number (the country code defaults to 86), choose **Send code**, then enter the SMS code and choose **Sign in**. Searching and viewing app details works without signing in; downloading requires a China-region sign-in. International (email) and China (mobile) sessions are stored separately, so you can remain signed in to both and each download is authorized against its own region. SMS codes are sent through PICO's Matrix service and may be rate-limited; if sending fails, wait and retry instead of requesting codes repeatedly. Don't have a China account yet? Register first on the [official PICO passport site](https://sso.picoxr.com/passport).
+**China store.** The web download panel has a **Global / China** switch. Choose **China** to search the China store (`appstore-cn.picoxr.com`) and sign in with a China mobile number: enter the number (the country code defaults to 86), choose **Send code**, then enter the SMS code and choose **Sign in**. Searching and viewing app details works without signing in; downloading requires a China sign-in. Global (email) and China (mobile) sessions are stored separately, so you can remain signed in to both and each download is authorized against its own region. SMS codes are sent through PICO's Matrix service and may be rate-limited; if sending fails, wait and retry instead of requesting codes repeatedly. Don't have a China account yet? Register first on the [official PICO passport site](https://sso.picoxr.com/passport).
 
 ![Web download panel with app version, file size and download buttons](assets/screenshots/web-download-en.webp)
 
@@ -64,7 +64,7 @@ Install PICO Store Lab on your headset once, then use it to find and install app
    ```
 
 2. Open **PICO Store Lab** from **Unknown Sources** in your headset’s app library. The section name may vary by PICO OS version.
-3. Search for an app and sign in using your PICO international account email and verification code.
+3. Search for an app and sign in using your PICO global account email and verification code.
 4. Choose **Get** for a free app or **Download** for one you already own. When prompted, allow PICO Store Lab to install apps and confirm the installation.
 5. For paid apps you don’t own yet, choose **View in PICO Store** to purchase them, then return to download.
 
@@ -82,7 +82,7 @@ Download the installer for your computer and open **PICO Store Lab** to search, 
 - **macOS:** Open the DMG and drag the app into Applications.
 - **Linux:** Allow the AppImage to run as a program in its file properties, then double-click to open it.
 
-Choose an app, sign in to your PICO international account, click **Download APK**, and choose a save location. Install the downloaded APK using your headset’s installer or ADB.
+Choose an app, sign in to your PICO global account, click **Download APK**, and choose a save location. Install the downloaded APK using your headset’s installer or ADB.
 
 Use **Check for updates** in the desktop window or Android account menu to find a newer version.
 
@@ -98,7 +98,7 @@ python -m pip install pico-store-lab
 
 Run the commands below inside this activated environment.
 
-**Sign in with your international account.** Send a one-time code to your email, then exchange the code you receive for a session:
+**Sign in with your global account.** Send a one-time code to your email, then exchange the code you receive for a session:
 
 ```sh
 pico-store-py send-code --email you@example.com
@@ -127,7 +127,7 @@ To localize the interface, add `--locale zh-CN`; it translates help (including e
 
 To narrow search results, add `--price free` or `--price paid`, for example `pico-store-py --region cn search 视频 --price free`. The filter applies to the current search page.
 
-The Python CLI also supports the mainland China store. Searching and app details work anonymously with `--region cn`: International and China sessions are stored separately; omit `--region` to use the international store.
+The Python CLI also supports the China store. Searching and app details work anonymously with `--region cn`: Global and China sessions are stored separately; omit `--region` to use the global store.
 
 ```sh
 pico-store-py --region cn search AeriPane
@@ -144,7 +144,7 @@ Sign in with your phone number and SMS code inside the official window. Need a C
 
 > The command-line SMS flow (`pico-store-py --region cn send-code --mobile ...` followed by `login --mobile ...`) calls the account API directly and may be rejected by PICO's device risk control (for example error 7), because a command-line client cannot run the official device-registration and risk SDKs that the app and the official web page use. It is retained for compatibility, but `login-window` is the recommended path.
 
-International and China sign-ins stay separate; omit `--region` to continue using the international store. See the [Python guide](packages/python/README.md) for more options.
+Global and China sign-ins stay separate; omit `--region` to continue using the global store. See the [Python guide](packages/python/README.md) for more options.
 
 ## For developers
 
