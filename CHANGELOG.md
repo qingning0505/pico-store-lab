@@ -105,4 +105,4 @@ All notable changes follow [Keep a Changelog](https://keepachangelog.com/en/1.1.
 - Rust desktop and Python command-line clients.
 - Native Kotlin/Jetpack Compose Android storefront with search, favorites, account sign-in, official listing details, and system-confirmed installation. Downloads are retained in `Downloads/PICO Store Lab`.
 - English and Chinese documentation and Android UI.
-- Cloudflare catalog and public release metadata at `pico.kanglives.top`.
+- Cloudflare catalog and public release metadata at `pico.qn0505.cc.cd`.

@@ -2,7 +2,7 @@
 
 Typed PICO store client for search, item lookup, email sign-in, authenticated download metadata and verified APK acquisition. Protocol builders, response validators, mirror policy and a replaceable transport are public. The GPUI desktop app uses this SDK.
 
-Add the SDK with `cargo add pico-store-lab`. For the native desktop app, use `cargo install pico-store-desktop --locked`, or [download an installer](https://pico.kanglives.top/en/download/).
+Add the SDK with `cargo add pico-store-lab`. For the native desktop app, use `cargo install pico-store-desktop --locked`, or [download an installer](https://pico.qn0505.cc.cd/en/download/).
 
 ```rust
 use pico_store_lab::{PicoStoreClient, StoreTarget};
