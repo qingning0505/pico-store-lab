@@ -105,4 +105,4 @@
 - Rust 桌面客户端与 Python 命令行客户端。
 - 原生 Kotlin/Jetpack Compose Android 商店，包含搜索、收藏、账号登录、官方详情页与系统确认安装。下载文件保存在 `Downloads/PICO Store Lab`。
 - 英文与中文文档及 Android 界面。
-- 位于 `pico.kanglives.top` 的 Cloudflare 目录与公开发布元数据。
+- 位于 `pico.qn0505.cc.cd` 的 Cloudflare 目录与公开发布元数据。
